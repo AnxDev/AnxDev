@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Backend - Layout Editoriale</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts per il tocco tipografico -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            mono: ['"Space Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .js-dots button {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background: rgba(229, 227, 223, 0.35);
+      transition: background 300ms;
+      cursor: pointer;
+      padding: 0;
+    }
+    .js-dots button.is-active {
+      background: #E5E3DF;
+    }
+    .js-slide {
+      opacity: 0;
+      transition: opacity 700ms ease;
+    }
+  </style>
+</head>
+<body class="bg-[#121212] text-[#E5E3DF] font-mono antialiased selection:bg-[#E5E3DF] selection:text-black">
+  <div class="max-w-6xl mx-auto px-6 py-12" >
+    
+    <!-- HEADER EDITORIALE -->
+    <header class="border-b-2 border-black pb-8 mb-16">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
+        <div>
+          <span class="text-xs uppercase tracking-widest text-slate-500 block mb-2">// Computer Engineering Student</span>
+          <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight font-serif uppercase">
+            ANDREA ALLETTO
+          </h1>
+        </div>
+        <div class="text-right font-serif italic text-lg">
+          Diplomato in Informatica (Istituto Tecnico) - <span class="not-italic font-mono text-sm uppercase">100 e Lode · 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- BIO & INFORMAZIONI (3 COLONNE) -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20 pb-12 border-b border-black/20" data-aos="fade-up" data-aos-delay="100">
+      
+      <div>
+        <h2 class="text-xs uppercase tracking-widest text-slate-400 mb-4">// BIO</h2>
+        <p class="text-sm leading-relaxed">
+          Diplomato con 100 e Lode presso un Istituto Tecnico Informatico. Ho imparato a
+programmare in Python all'età di 12 anni. Alle superiori ho appreso
+C++ e, successivamente, Java con OOP e PHP con SQL/MySQL; ho anche realizzato
+videogiochi con Unity in C#. Ciò che imparo a scuola lo approfondisco molto in autonomia
+creando progetti personali. Lavoro con Arduino su diversi progetti hands-on e sto
+esplorando ESP32 e freeRTOS per moduli WiFi e task real-time. Applico la libreria
+FastF1 all'analisi delle telemetrie di Formula 1. Ho una forte predisposizione ad
+imparare nuove tecnologie in maniera rapida e autonoma.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xs uppercase tracking-widest text-slate-400 mb-4">// TECH STACK</h2>
+        <ul class="text-sm space-y-1">
+          <li><strong class="font-bold">Deep:</strong> Python, C/C++ (embedded)</li>
+          <li><strong class="font-bold">Web / Backend:</strong> HTML, CSS, JS, PHP, SQL, MySQL</li>
+          <li><strong class="font-bold">Coursework:</strong> Java (OOP), C# (Unity)</li>
+          <li><strong class="font-bold">Embedded:</strong> Arduino, ESP32, freeRTOS (in apprendimento)</li>
+          <li><strong class="font-bold">Tools:</strong> Git, GitHub, VS Code, Apache</li>
+          <li><strong class="font-bold">Libraries:</strong> FastF1, matplotlib</li>
+          <li><strong class="font-bold">What I Speak:</strong> Italian (Mother Tongue), English (B2)</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-xs uppercase tracking-widest text-slate-400 mb-4">// CONTATTI</h2>
+        <div class="text-sm space-y-2">
+          <p><a href="mailto:andrea.alletto02@community.unipa.it" class="underline decoration-1 underline-offset-4 hover:bg-black hover:text-white transition-all px-1 -ml-1">andrea.alletto02@community.unipa.it</a></p>
+          <p><a href="https://github.com/AnxDev" target="_blank" class="underline decoration-1 underline-offset-4 hover:bg-black hover:text-white transition-all px-1 -ml-1">github.com/AnxDev</a></p>
+          <p><a href="https://www.linkedin.com/in/andrea-alletto-435146212/" target="_blank" class="underline decoration-1 underline-offset-4 hover:bg-black hover:text-white transition-all px-1 -ml-1">www.linkedin.com/in/andrea-alletto/</a></p>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="mb-20 pb-12 border-b border-black/20" data-aos="fade-up">
+  
+  <div class="flex justify-between items-baseline mb-8">
+    <h2 class="text-3xl font-mono font-bold italic">Le mie passioni</h2>
+    <span class="text-xs uppercase text-slate-500 font-mono">// Personal Passions</span>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6 font-mono">
+    
+    <!-- PASSIONE 1: ARTE & DESIGN -->
+    <div class="border border-black p-5 bg-black/40 hover:bg-black hover:text-white transition-colors duration-300 group">
+      <span class="text-xs text-slate-400 group-hover:text-slate-400 block mb-2">01 / INGEGNERIA</span>
+      <h3 class="font-mono font-bold text-xl mb-2">Ingegneria</h3>
+      <p class="text-xs leading-relaxed text-slate-300 group-hover:text-slate-300">
+        L'azione di creare e progettare è sempre stata una mia passione, il trasferire una visione in un oggetto tangibile.
+      </p>
+    </div>
+
+    <!-- PASSIONE 2: ARCHITETTURA -->
+    <div class="border border-black p-5 bg-black/40 hover:bg-black hover:text-white transition-colors duration-300 group">
+      <span class="text-xs text-slate-400 group-hover:text-slate-400 block mb-2">02 / PROGRAMMAZIONE</span>
+      <h3 class="font-mono font-bold text-xl mb-2">Programmazione</h3>
+      <p class="text-xs leading-relaxed text-slate-300 group-hover:text-slate-300">
+        Ricollegata alla mia passione per l'ingegneria, la programmazione è il mezzo con cui posso dare vita ai miei progetti.
+      </p>
+    </div>
+
+    <!-- PASSIONE 3: MUSICA / SUONO -->
+    <div class="border border-black p-5 bg-black/40 hover:bg-black hover:text-white transition-colors duration-300 group">
+      <span class="text-xs text-slate-400 group-hover:text-slate-400 block mb-2">03 / MOTORSPORT</span>
+      <h3 class="font-mono font-bold text-xl mb-2">Motor Sport</h3>
+      <p class="text-xs leading-relaxed text-slate-300 group-hover:text-slate-300">
+        Da appassionato di Formula 1, seguo le gare e trovo interesse nell'analisi dei dati telemetrici dei piloti e delle vetture. Inoltre mi ha sempre affascinato lo spirito ingegneristico che sta dietro alla ricerca delle prestazioni e dell'innovazione tecnologica.
+      </p>
+    </div>
+
+    <!-- PASSIONE 4: LETTURA / SAGGISTICA -->
+    <div class="border border-black p-5 bg-black/40 hover:bg-black hover:text-white transition-colors duration-300 group">
+      <span class="text-xs text-slate-400 group-hover:text-slate-400 block mb-2">04 / Musica</span>
+      <h3 class="font-mono font-bold text-xl mb-2 italic">Hip Hop</h3>
+      <p class="text-xs leading-relaxed text-slate-300 group-hover:text-slate-300">
+        Mi affascina la cultura Hip Hop americana e la sua influenza sulla musica e sul design. Ho sempre trovato ispirazione nell'espressione artistica del brand Yeezy.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+    <!-- FORMULA STUDENT / EMBEDDED -->
+    <section class="mb-20 pb-12 border-b border-black/20" data-aos="fade-up">
+      <div class="flex justify-between items-baseline mb-8">
+        <h2 class="text-3xl font-mono font-bold italic">Formula Student / Embedded</h2>
+        <span class="text-xs uppercase text-slate-500 font-mono">// Wiring &amp; Data</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 font-mono">
+        <div class="border border-black p-5 bg-black/40 hover:bg-black hover:text-white transition-colors duration-300 group">
+          <span class="text-xs text-slate-400 block mb-2">INTERESSE · DATA-ACQUISITION</span>
+          <h3 class="font-mono font-bold text-xl mb-2">Telemetria</h3>
+          <p class="text-xs leading-relaxed text-slate-300">
+            Porto basi di Python + analisi dati (FastF1) e embedded per signal, sensori e data-logging.
+          </p>
+        </div>
+        <div class="border border-black p-5 bg-black/40 hover:bg-black hover:text-white transition-colors duration-300 group">
+          <span class="text-xs text-slate-400 block mb-2">ARDUINO · C++</span>
+          <h3 class="font-mono font-bold text-xl mb-2">Embedded</h3>
+          <p class="text-xs leading-relaxed text-slate-300">
+            Esperienza pratica con Arduino su diversi progetti: lettura di sensori, attuatori e interfacce grafiche.
+          </p>
+        </div>
+        <div class="border border-black p-5 bg-black/40 hover:bg-black hover:text-white transition-colors duration-300 group">
+          <span class="text-xs text-slate-400 block mb-2">ESP32 · FREERTOS</span>
+          <h3 class="font-mono font-bold text-xl mb-2">Continuous Learning</h3>
+          <p class="text-xs leading-relaxed text-slate-300">
+            Forte predisposizione ad imparare nuove tecnologie: in esplorazione ESP32, WiFi e freeRTOS.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRIGLIA PROGETTI (STYLE POSTER 2x2) -->
+    <main>
+      <div class="flex justify-between items-baseline mb-8">
+        <h2 class="text-3xl font-mono font-bold">Progetti Selezionati</h2>
+        <span id="projects-counter" class="text-xs uppercase text-slate-500">01 — 01</span>
+      </div>
+
+      <!-- Per aggiungere un progetto: duplica l'<article> e rinomina le classi js-* nel carosello -->
+      <div id="projects-grid" class="grid grid-cols-1 gap-12" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- PROGETTO MEEZY -->
+        <article class="group bg-[#1A1A1A] p-6 border border-[#2A2A2A] hover:border-[#E5E3DF] transition-all duration-300" data-aos="fade-up">
+
+          <!-- Carosello screenshot -->
+          <div class="aspect-[16/9] bg-[#0D0D0D] overflow-hidden mb-6 relative js-carousel" data-interval="3500">
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/Screenshot%202026-08-19%20150331.png" alt="Screenshot MEEZY - vista 1" class="max-w-full max-h-full" />
+            </div>
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/Screenshot%202026-08-19%20150424.png" alt="Screenshot MEEZY - vista 2" class="max-w-full max-h-full" />
+            </div>
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/Screenshot%202026-08-19%20150509.png" alt="Screenshot MEEZY - vista 3" class="max-w-full max-h-full" />
+            </div>
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/Screenshot%202026-08-19%20150717.png" alt="Screenshot MEEZY - vista 4" class="max-w-full max-h-full" />
+            </div>
+            <span class="absolute top-3 left-3 bg-[#E5E3DF] text-black font-mono text-[10px] tracking-widest px-2 py-1 font-bold z-10">MEEZY-01</span>
+            <div class="js-dots absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2 z-10" role="group" aria-label="Selezione schermate"></div>
+            <span class="js-counter absolute bottom-3 right-3 text-[#888888] font-mono text-[10px] tracking-widest z-10">01 / 04</span>
+          </div>
+
+          <!-- Titolo & Metadata Industriali -->
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold font-mono uppercase tracking-tighter">MEEZY - EASY MENU</h3>
+            <span class="text-[10px] text-[#888888] font-mono">[BACKEND]</span>
+          </div>
+
+          <p class="text-xs text-[#A0A0A0] font-mono leading-relaxed uppercase">
+            UNA PIATTAFORMA CHE PERMETTE DI CREARE MENU DIGITALI PER RISTORANTI, BAR E CAFFETTERIE. 100% CUSTOMIZZABILE. BACKEND LAMP (PHP + MySQL). <a href="https://github.com/AnxDev/Meezy" target="_blank" class="underline decoration-1 underline-offset-4 hover:bg-black hover:text-white px-1 -ml-1">REPO</a>
+          </p>
+
+        </article>
+        <!-- PROGETTO F1 TELEMETRY BOT SOCIAL -->
+        <article class="group bg-[#1A1A1A] p-6 border border-[#2A2A2A] hover:border-[#E5E3DF] transition-all duration-300" data-aos="fade-up">
+
+          <!-- Carosello screenshot -->
+          <div class="aspect-[16/9] bg-[#0D0D0D] overflow-hidden mb-6 relative js-carousel" data-interval="3500">
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/F1telemetrybot-01.png" alt="Screenshot F1 TELEMETRY BOT - vista 1" class="max-w-full max-h-full" />
+            </div>
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/F1telemetrybot-02.png" alt="Screenshot F1 TELEMETRY BOT - vista 2" class="max-w-full max-h-full" />
+            </div>
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/F1telemetrybot-03.png" alt="Screenshot F1 TELEMETRY BOT - vista 3" class="max-w-full max-h-full" />
+            </div>
+            <span class="absolute top-3 left-3 bg-[#E5E3DF] text-black font-mono text-[10px] tracking-widest px-2 py-1 font-bold z-10">F1-TELEMETRY-BOT</span>
+            <div class="js-dots absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2 z-10" role="group" aria-label="Selezione schermate"></div>
+            <span class="js-counter absolute bottom-3 right-3 text-[#888888] font-mono text-[10px] tracking-widest z-10">01 / 04</span>
+          </div>
+
+          <!-- Titolo & Metadata Industriali -->
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold font-mono uppercase tracking-tighter">F1 TELEMETRY BOT</h3>
+            <span class="text-[10px] text-[#888888] font-mono">[BACKEND]</span>
+          </div>
+
+          <p class="text-xs text-[#A0A0A0] font-mono leading-relaxed uppercase">
+            UN BOT DI TELEGRAM CHE FORNISCE TELEMETRIA DELLA FORMULA 1 GRAZIE ALLA LIBRERIA FASTF1. IL BOT è IN GRADO DI COMPARARE I TEMPI DI DUE PILOTI IN UN GRAFICO (MATPLOTLIB) E DI VISUALIZZARE I TEMPI DI UN PILOTA IN UNA SESSIONE SPECIFICA. <a href="https://github.com/AnxDev/telegramtelemetrybotf1" target="_blank" class="underline decoration-1 underline-offset-4 hover:bg-black hover:text-white px-1 -ml-1">REPO</a>
+          </p>
+
+        </article>
+
+        <!-- PROGETTO FANTAF1 PREDICTIONS -->
+
+        <article class="group bg-[#1A1A1A] p-6 border border-[#2A2A2A] hover:border-[#E5E3DF] transition-all duration-300" data-aos="fade-up">
+
+          <!-- Carosello screenshot -->
+          <div class="aspect-[16/9] bg-[#0D0D0D] overflow-hidden mb-6 relative js-carousel" data-interval="3500">
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/fantaF1-predictions-01.png" alt="Screenshot FANTAF1 PREDICTIONS - vista 1" class="max-w-full max-h-full" />
+            </div>
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/fantaF1-predictions-02.png" alt="Screenshot FANTAF1 PREDICTIONS - vista 2" class="max-w-full max-h-full" />
+            </div>
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/fantaF1-predictions-03.png" alt="Screenshot FANTAF1 PREDICTIONS - vista 3" class="max-w-full max-h-full" />
+            </div>
+            <div class="js-slide absolute inset-0 h-full flex items-center justify-center">
+              <img src="app%20screenshots/fantaF1-predictions-04.png" alt="Screenshot FANTAF1 PREDICTIONS - vista 4" class="max-w-full max-h-full" />
+            </div>
+            <span class="absolute top-3 left-3 bg-[#E5E3DF] text-black font-mono text-[10px] tracking-widest px-2 py-1 font-bold z-10">FANTAF1 PREDICTIONS</span>
+            <div class="js-dots absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2 z-10" role="group" aria-label="Selezione schermate"></div>
+            <span class="js-counter absolute bottom-3 right-3 text-[#888888] font-mono text-[10px] tracking-widest z-10">01 / 04</span>
+          </div>
+
+          <!-- Titolo & Metadata Industriali -->
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold font-mono uppercase tracking-tighter">FANTAF1 PREDICTIONS</h3>
+            <span class="text-[10px] text-[#888888] font-mono">[BACKEND]</span>
+          </div>
+
+          <p class="text-xs text-[#A0A0A0] font-mono leading-relaxed uppercase">
+            UN NOTEBOOK DI PYTHON CHE UTILIZZA LA LIBRERIA FASTF1 PER STIMARE LA FORMAZIONE MIGLIORE DI UNA SQUADRA DI FANTAF1 IN BASE AI DATI TELEMETRICI DELLE PROVE LIBERE 3. <a href="https://github.com/AnxDev/FantaF1_Predictions" target="_blank" class="underline decoration-1 underline-offset-4 hover:bg-black hover:text-white px-1 -ml-1">REPO</a>
+          </p>
+
+        </article>
+      </div>
+      <br>
+      <p>E altro sul mio <a href="https://github.com/AnxDev" target="_blank" class="underline decoration-1 underline-offset-4 hover:bg-black hover:text-white px-1 -ml-1">GitHub</a></p>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-24 pt-8 border-t border-black flex flex-col md:flex-row justify-between text-xs text-slate-500">
+      <p>© 2026 — Designed with Editorial Precision</p>
+      <p>Hosted on GitHub Pages</p>
+    </footer>
+
+  </div>
+  <!-- Inserisci prima della chiusura di </body> -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+    AOS.init({
+        duration: 800, // durata dell'animazione in ms
+        once: true     // anima solo la prima volta che si scorre
+    });
+
+    // Carosello automatico: inizializza tutti i .js-carousel della pagina
+    function initCarousel(carousel) {
+      var slides = carousel.querySelectorAll('.js-slide');
+      var dotsBox = carousel.querySelector('.js-dots');
+      var counter = carousel.querySelector('.js-counter');
+      var total = slides.length;
+      if (total <= 1) return;
+
+      var index = 0;
+      var timer;
+      var interval = Number(carousel.dataset.interval) || 3500;
+
+      for (var i = 0; i < total; i++) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', 'Vai alla schermata ' + (i + 1));
+        dot.addEventListener('click', function (n) {
+          return function () { go(n); restart(); };
+        }(i));
+        dotsBox.appendChild(dot);
+      }
+      var dots = dotsBox.children;
+
+      function render() {
+        for (var i = 0; i < total; i++) {
+          slides[i].style.opacity = i === index ? '1' : '0';
+          dots[i].classList.toggle('is-active', i === index);
+        }
+        if (counter) {
+          counter.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(total).padStart(2, '0');
+        }
+      }
+
+      function go(i) {
+        index = (i + total) % total;
+        render();
+      }
+
+      function next() { go(index + 1); }
+
+      function start() {
+        clearInterval(timer);
+        timer = setInterval(next, interval);
+      }
+
+      function restart() {
+        clearInterval(timer);
+        timer = setInterval(next, interval);
+      }
+
+      carousel.addEventListener('mouseenter', function () { clearInterval(timer); });
+      carousel.addEventListener('mouseleave', start);
+
+      render();
+      start();
+    }
+    document.querySelectorAll('.js-carousel').forEach(initCarousel);
+
+    // Aggiorna il contatore progetti (01 — NN)
+    var projectsCounter = document.getElementById('projects-counter');
+    var projectsGrid = document.getElementById('projects-grid');
+    if (projectsCounter && projectsGrid) {
+      var totalProjects = projectsGrid.querySelectorAll(':scope > article').length;
+      projectsCounter.textContent = '01 — ' + String(totalProjects).padStart(2, '0');
+    }
+    </script>
+</body>
+</html>
